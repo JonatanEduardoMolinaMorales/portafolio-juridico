@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Portafolio Jurídico</title>
+
+<style>
+body {
+    font-family: Arial;
+    background: #0f172a;
+    color: white;
+    margin: 0;
+}
+
+h1 {
+    text-align: center;
+    padding: 20px;
+}
+
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    color: black;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 80px;
+    height: 80px;
+}
+
+.btn {
+    background: #2563eb;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#info {
+    background: white;
+    color: black;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 10px;
+    display: none;
+    line-height: 1.6;
+}
+</style>
+
+<script>
+function mostrarInfo(titulo, contenido) {
+    document.getElementById("info").style.display = "block";
+    document.getElementById("titulo").innerText = titulo;
+    document.getElementById("texto").innerHTML = contenido;
+    document.getElementById("info").scrollIntoView({behavior: "smooth"});
+}
+</script>
+
+</head>
+
+<body>
+
+<h1>Portafolio Jurídico Digital - Jonatan Molina</h1>
+
+<div class="contenedor">
+
+<!-- INTERNET Y DERECHO -->
+<div class="card">
+<img src="img/Internet y Derecho.png">
+<h3>Internet y Derecho</h3>
+<button class="btn" onclick="mostrarInfo('Internet y Derecho', `
+<h4>Concepto General</h4>
+La Internet es una red global que conecta millones de dispositivos en todo el mundo, permitiendo el intercambio inmediato de información. Su crecimiento ha cambiado profundamente la forma en que las personas interactúan, trabajan, estudian y realizan negocios.<br><br>
+
+<h4>Relación con el Derecho</h4>
+El Derecho surge como un mecanismo para regular el uso de Internet, estableciendo normas que protejan a los usuarios y eviten abusos. Esto incluye la regulación de la privacidad, la seguridad digital y los derechos fundamentales.<br><br>
+
+<h4>Servicios Principales</h4>
+La World Wide Web permite acceder a páginas web interconectadas. El correo electrónico facilita la comunicación formal, mientras que otras herramientas digitales permiten la interacción social y comercial.<br><br>
+
+<h4>Importancia Jurídica</h4>
+El uso de Internet ha generado nuevos desafíos legales como delitos informáticos, comercio electrónico y protección de datos personales. Por ello, el Derecho debe adaptarse constantemente a los cambios tecnológicos.<br><br>
+
+<h4>Impacto en la Sociedad</h4>
+Internet ha facilitado el acceso a la información, la educación en línea, la globalización del comercio y la modernización de los sistemas judiciales.
+
+`)">Leer más</button>
+</div>
+
+<!-- COMERCIO ELECTRÓNICO -->
+<div class="card">
+<img src="img/comercio electronico.png">
+<h3>Comercio Electrónico</h3>
+<button class="btn" onclick="mostrarInfo('Comercio Electrónico', `
+<h4>Definición</h4>
+El comercio electrónico es la compra y venta de bienes y servicios mediante plataformas digitales en Internet.<br><br>
+
+<h4>Tipos</h4>
+- B2C: empresa a consumidor<br>
+- B2B: empresa a empresa<br>
+- C2C: consumidor a consumidor<br><br>
+
+<h4>Funcionamiento</h4>
+Utiliza plataformas digitales, sistemas de pago electrónicos y redes de distribución para realizar transacciones rápidas y eficientes.<br><br>
+
+<h4>Aspectos Legales</h4>
+Incluye la regulación de contratos electrónicos, protección del consumidor, seguridad en pagos y protección de datos.<br><br>
+
+<h4>Riesgos</h4>
+Fraudes, robo de identidad, estafas y vulneración de datos personales.<br><br>
+
+<h4>Importancia</h4>
+Ha revolucionado la economía global, permitiendo transacciones sin límites geográficos.
+
+`)">Leer más</button>
+</div>
+
+<!-- DELITOS -->
+<div class="card">
+<img src="img/Delitos informaticos.png">
+<h3>Delitos Informáticos</h3>
+<button class="btn" onclick="mostrarInfo('Delitos Informáticos', `
+<h4>Concepto</h4>
+Son actos ilícitos cometidos mediante el uso de tecnologías digitales.<br><br>
+
+<h4>Tipos</h4>
+- Hackeo<br>
+- Fraude electrónico<br>
+- Robo de datos<br>
+- Suplantación de identidad<br><br>
+
+<h4>Características</h4>
+Son difíciles de rastrear, pueden ser internacionales y afectan tanto a sistemas como a personas.<br><br>
+
+<h4>Regulación</h4>
+Se sancionan mediante el Derecho Penal y requieren cooperación internacional.<br><br>
+
+<h4>Importancia</h4>
+Representan uno de los mayores desafíos legales en la era digital.
+
+`)">Leer más</button>
+</div>
+
+<!-- DERECHO INFORMATICO -->
+<div class="card">
+<img src="img/Derecho Informatico.png">
+<h3>Derecho Informático</h3>
+<button class="btn" onclick="mostrarInfo('Derecho Informático', `
+El Derecho Informático regula el uso de las tecnologías de la información, incluyendo protección de datos, comercio electrónico y delitos digitales.<br><br>
+
+Surge como respuesta al avance tecnológico y la necesidad de establecer normas que garanticen seguridad jurídica. Se relaciona con la informática, la cibernética y las TIC.<br><br>
+
+Existen nuevas corrientes como el Derecho de Internet, Derecho Telemático y Derecho de las TIC, que amplían su alcance. También se debate si es una rama autónoma o una extensión de otras áreas del Derecho.
+`)">Leer más</button>
+</div>
+
+<!-- PROTECCION DE DATOS -->
+<div class="card">
+<img src="img/proteccion de datos.png">
+<h3>Protección de Datos</h3>
+<button class="btn" onclick="mostrarInfo('Protección de Datos', `
+La protección de datos personales busca garantizar el uso adecuado de la información de las personas, evitando abusos y protegiendo la privacidad.<br><br>
+
+Incluye derechos como acceso, rectificación, cancelación y oposición (ARCO), que permiten controlar la información personal.<br><br>
+
+El Habeas Data permite conocer, actualizar y eliminar datos en bases públicas o privadas. Los datos pueden ser sensibles o no sensibles.<br><br>
+
+Las instituciones deben garantizar seguridad en el manejo de la información y cumplir con normas legales que regulan su tratamiento.
+`)">Leer más</button>
+</div>
+
+<!-- DOCUMENTOS -->
+<div class="card">
+<img src="img/documentos electronicos.png">
+<h3>Documentos Electrónicos</h3>
+<button class="btn" onclick="mostrarInfo('Documentos Electrónicos', `
+Los documentos electrónicos son archivos digitales con validez legal, basados en el principio de equivalencia funcional.<br><br>
+
+Incluyen contratos, facturas y correos electrónicos. Su validez depende de garantizar autenticidad, integridad y disponibilidad.<br><br>
+
+Los contratos electrónicos permiten acuerdos en línea, incluyendo cláusulas de confidencialidad y restricción para proteger información.
+`)">Leer más</button>
+</div>
+
+<!-- FIRMA -->
+<div class="card">
+<img src="img/firma electronica.png">
+<h3>Firma Electrónica</h3>
+<button class="btn" onclick="mostrarInfo('Firma Electrónica', `
+La firma electrónica permite identificar a una persona en medios digitales mediante sistemas de seguridad como claves y certificados.<br><br>
+
+Garantiza la autenticidad e integridad de documentos electrónicos, siendo fundamental en contratos digitales y trámites en línea.
+`)">Leer más</button>
+</div>
+
+<!-- INFORMATICA JURIDICA -->
+<div class="card">
+<img src="img/informatica juridica.png">
+<h3>Informática Jurídica</h3>
+<button class="btn" onclick="mostrarInfo('Informática Jurídica', `
+La informática jurídica consiste en el uso de tecnología para optimizar procesos legales, gestionar información y apoyar decisiones.<br><br>
+
+Incluye gestión de expedientes, bases de datos y sistemas de análisis jurídico que modernizan la administración de justicia.
+`)">Leer más</button>
+</div>
+
+<!-- DERECHO LABORAL -->
+<div class="card">
+<img src="img/derecho laboral.png">
+<h3>Derecho Laboral</h3>
+<button class="btn" onclick="mostrarInfo('Derecho Laboral', `
+El Derecho Laboral regula las relaciones entre trabajadores y empleadores, estableciendo derechos y obligaciones.<br><br>
+
+Incluye contratos, jornadas laborales, despidos y condiciones de trabajo. También contempla nuevas formas como el teletrabajo.<br><br>
+
+La relación laboral puede suspenderse o terminarse, y el despido puede ser directo o indirecto. Su objetivo es proteger al trabajador y garantizar condiciones justas.
+`)">Leer más</button>
+</div>
+
+</div>
+
+<div id="info">
+<h2 id="titulo"></h2>
+<p id="texto"></p>
+</div>
+
+</body>
+</html>
